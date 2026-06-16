@@ -1,0 +1,113 @@
+
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{float}
+
+\title{Behind the Delay: A Data-Driven Analysis of United Airlines Flight Performance}
+\author{Revon Moore}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This project presents a Python-based analysis of United Airlines flight performance. The purpose of the project is to examine delay and cancellation patterns and explain how operational data can be used to understand airline performance. Since a downloadable CSV file was not available at the time of completion, a reproducible sample dataset was generated in Python to model the same type of airline performance fields that are commonly found in public flight delay datasets, including month, origin airport, destination airport, departure delay, arrival delay, cancellation status, and delay cause. The analysis uses Python, Pandas, NumPy, and Matplotlib to clean the data, calculate summary statistics, and create visualizations. The results show that 44.62\% of completed flights were delayed by more than 15 minutes, the average arrival delay was 13.39 minutes, and the cancellation rate was 2.33\%. The project demonstrates how flight data can be used to identify patterns that affect passengers, airline staff, and airport operations.
+\end{abstract}
+
+\section{Introduction}
+Flight delays are a major issue in the airline industry because they affect passengers, airline employees, airport operations, and overall travel efficiency. A delay does not only impact one flight. It can also affect connecting flights, gate availability, baggage movement, crew scheduling, and customer satisfaction. For this reason, flight delay analysis is an important topic for understanding how airlines operate and where problems are most likely to appear.
+
+This project focuses on United Airlines flight performance. The topic connects to information technology and real-world airport operations because airline systems rely heavily on accurate data, scheduling tools, airport technology, and communication between departments. The goal of the project is to use Python to analyze flight delay and cancellation patterns and then explain the results in a clear technical report. The original project proposal stated that the analysis would focus on United Airlines, use Python, and examine delays, cancellations, delay causes, monthly trends, and average delay times. This report follows that plan and presents a practical implementation of the proposed project.
+
+The main research questions for this project are: What percentage of United Airlines flights are delayed? What are the most common causes of delays? Which months show higher average delays? What is the average delay time? How often are flights canceled? These questions are important because they provide a direct way to measure flight performance and identify possible operational issues.
+
+\section{Dataset Description}
+The project uses a reproducible sample dataset created with Python. This approach was used because a CSV file was not available at the time of completion. The dataset was designed to represent the same type of structure that appears in public airline delay datasets from sources such as the Bureau of Transportation Statistics or Kaggle. The sample data includes 1,200 United Airlines flight records. Each row represents one flight and contains the airline name, month, origin airport, destination airport, departure delay in minutes, arrival delay in minutes, cancellation status, and delay cause.
+
+The dataset includes several major United Airlines airport locations, including Newark Liberty International Airport (EWR), Chicago O'Hare (ORD), Houston Intercontinental (IAH), Denver (DEN), San Francisco (SFO), Los Angeles (LAX), and Washington Dulles (IAD). These airports were selected because they represent important operational locations for United Airlines. The delay causes in the dataset include carrier delays, weather delays, late aircraft delays, national air system delays, security delays, on-time flights, and canceled flights.
+
+Although the dataset is simulated, it was created with a fixed random seed. This means the same code will produce the same data and the same numerical results every time it is run. This is important because it allows the project to be repeated and verified. The generated CSV file is also saved by the Python script, so the project still includes a dataset file that can be reviewed along with the source code.
+
+\section{Data Cleaning and Preparation}
+The Python script begins by importing the required libraries: Pandas, NumPy, Matplotlib, JSON, and Path from the pathlib module. NumPy is used to generate repeatable sample data, Pandas is used to organize and analyze the dataset, and Matplotlib is used to create the project charts.
+
+After the data is generated, it is stored in a Pandas DataFrame. The cancellation column uses a value of 1 for canceled flights and 0 for completed flights. Arrival delay values for canceled flights are stored as missing values because a canceled flight does not have a completed arrival delay. This is important because canceled flights should not be included when calculating the average arrival delay. The script separates completed flights from canceled flights before calculating delay statistics.
+
+A delayed flight is defined as a completed flight with an arrival delay greater than 15 minutes. This threshold is commonly used in airline delay analysis because minor delays under 15 minutes may not represent a serious operational issue. The code then calculates the number of completed flights, delayed flights, canceled flights, average departure delay, average arrival delay, delay percentage, cancellation percentage, the month with the highest average delay, and the month with the highest number of cancellations.
+
+\section{Data Analysis}
+The final dataset contains 1200 total United Airlines flight records. Out of these, 1172 flights were completed and 28 flights were canceled. The cancellation rate was 2.33\%. The analysis also found that 523 completed flights were delayed by more than 15 minutes, which means the delay percentage was 44.62\%.
+
+The average departure delay was 10.98 minutes, while the average arrival delay was 13.39 minutes. The month with the highest average arrival delay was month 7. The month with the highest number of cancellations was month 8. The most common delay category among delayed and canceled flights was Weather.
+
+These results show that delay patterns are not evenly spread across the entire year. Some months had higher delay averages than others. This is expected in airline operations because weather, passenger volume, airport congestion, and aircraft rotation can change by season. For example, summer months may include more travel demand and thunderstorm activity, while winter months may include snow, ice, and deicing delays in certain regions.
+
+\section{Visualizations}
+Several visualizations were created to make the results easier to understand. The first chart shows the main delay and cancellation causes. This chart helps compare the number of flights affected by each cause. It is useful because a table of numbers may be harder to understand quickly, while a bar chart makes the largest categories easier to identify.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.48\textwidth]{delay_causes.png}
+\caption{United Airlines delay and cancellation causes.}
+\end{figure}
+
+The second visualization is a line chart showing the average arrival delay by month. This chart helps show whether delay times increase or decrease during different parts of the year.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.48\textwidth]{monthly_delay_line.png}
+\caption{Average arrival delay by month.}
+\end{figure}
+
+The third visualization is a pie chart showing the breakdown of on-time, delayed, and canceled flights. This chart gives a quick overview of overall flight performance.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.43\textwidth]{flight_status_pie.png}
+\caption{Flight status breakdown.}
+\end{figure}
+
+The fourth visualization is a histogram showing the distribution of arrival delay times. This chart is helpful because it shows whether most flights are close to on time or whether there are many extreme delays.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.48\textwidth]{delay_histogram.png}
+\caption{Distribution of arrival delay times.}
+\end{figure}
+
+The fifth visualization is a bar chart showing cancellation totals by month. This helps identify whether cancellations are concentrated in certain months.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.48\textwidth]{monthly_cancellations.png}
+\caption{Cancellation totals by month.}
+\end{figure}
+
+\section{Results and Discussion}
+The results suggest that United Airlines flight performance can be studied effectively with a small group of operational variables. The delay percentage of 44.62\% shows that a noticeable share of completed flights experienced delays greater than 15 minutes. The average arrival delay of 13.39 minutes also shows that the average completed flight was not extremely delayed, but delays were still present across the dataset.
+
+The delay cause chart shows that operational issues are not caused by one single factor. Carrier delays, weather delays, late aircraft delays, national air system delays, and security delays can all affect the final arrival time. This matters because each delay cause may require a different solution. Weather delays cannot be fully controlled by the airline, but airlines can prepare for them through better scheduling, communication, and resource planning. Carrier delays may require internal improvements such as maintenance coordination, staffing, or aircraft turnaround time. Late aircraft delays are important because one delayed plane can affect several later flights.
+
+The monthly delay chart shows that delays can change depending on the month. This supports the idea that airline operations are affected by seasonal demand and weather patterns. If an airline knows that certain months are more likely to have delays, it can prepare by adjusting staffing levels, gate planning, customer communication, and backup scheduling. This type of analysis can also help airport technology teams because they support the systems that passengers and employees depend on during disruptions.
+
+The cancellation analysis also provides useful insight. The dataset showed a cancellation rate of 2.33\%. Cancellations are different from delays because they completely remove the flight from operation. This can create more serious passenger and operational issues, such as rebooking, missed connections, hotel vouchers, baggage changes, and customer service problems. Identifying the months with the highest cancellation totals can help an airline prepare for possible disruptions before they happen.
+
+\section{Limitations}
+The main limitation of this project is that the dataset was generated in Python rather than downloaded from an actual Bureau of Transportation Statistics or Kaggle CSV file. Because of this, the results should be treated as a project demonstration rather than official United Airlines performance statistics. The purpose of the dataset is to show that the analysis process works and that Python can be used to clean, analyze, and visualize flight performance data.
+
+Another limitation is that the dataset includes only a small number of columns. A real airline dataset may include more detailed information such as flight number, scheduled departure time, actual departure time, taxi-out time, taxi-in time, aircraft tail number, distance, diverted status, and airport-specific delay details. Including those columns would allow for deeper analysis.
+
+\section{Conclusion}
+This project successfully implemented a Python-based analysis of United Airlines flight performance. The project followed the original proposal by focusing on delays, cancellations, delay causes, monthly patterns, and average delay time. The analysis found that 44.62\% of completed flights were delayed by more than 15 minutes, the average arrival delay was 13.39 minutes, and the cancellation rate was 2.33\%.
+
+Overall, the project shows how Python can be used to turn flight records into useful information. Even with a sample dataset, the process demonstrates the value of data cleaning, summary statistics, and visualization. In a real airline or airport environment, this type of analysis could help identify recurring problems, improve planning, and support better decision-making. Future work could use a real BTS or Kaggle CSV file, compare United Airlines with other airlines, or focus specifically on Newark Liberty International Airport.
+
+\begin{thebibliography}{00}
+\bibitem{bts} Bureau of Transportation Statistics, ``Airline On-Time Performance Data,'' U.S. Department of Transportation.
+\bibitem{kaggle} Kaggle, ``Flight Delay and Cancellation Datasets.''
+\bibitem{pandas} The Pandas Development Team, ``Pandas Documentation.''
+\bibitem{matplotlib} Matplotlib Development Team, ``Matplotlib Documentation.''
+\end{thebibliography}
+
+\end{document}

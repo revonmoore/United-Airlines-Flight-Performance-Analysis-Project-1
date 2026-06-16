@@ -1,0 +1,1201 @@
+Airline,Month,Origin,Destination,Departure_Delay_Min,Arrival_Delay_Min,Cancelled,Delay_Cause
+United Airlines,5,SFO,MCO,9.9,19.1,0,On Time
+United Airlines,12,EWR,MCO,27.0,22.2,0,Weather
+United Airlines,9,EWR,SFO,1.4,10.4,0,On Time
+United Airlines,8,ORD,LAX,22.2,11.1,0,Security
+United Airlines,3,IAH,DEN,-3.9,2.7,0,On Time
+United Airlines,3,SFO,ATL,-0.7,-19.5,0,On Time
+United Airlines,1,SFO,LAS,13.4,19.1,0,On Time
+United Airlines,11,IAH,DEN,-0.7,10.8,0,On Time
+United Airlines,8,ORD,SFO,18.4,8.7,0,Carrier
+United Airlines,9,IAD,MCO,9.2,19.0,0,On Time
+United Airlines,1,IAH,LAS,9.5,13.0,0,On Time
+United Airlines,12,IAH,MCO,7.3,26.3,0,On Time
+United Airlines,10,EWR,ATL,11.3,5.7,0,On Time
+United Airlines,4,SFO,LAX,-3.4,27.8,0,On Time
+United Airlines,3,SFO,DEN,11.7,-9.2,0,On Time
+United Airlines,3,EWR,DEN,5.9,5.6,0,On Time
+United Airlines,5,EWR,BOS,11.2,-2.8,0,On Time
+United Airlines,7,SFO,LAS,16.0,37.5,0,Weather
+United Airlines,6,DEN,IAD,18.6,19.0,0,National Air System
+United Airlines,5,ORD,SFO,11.0,12.3,0,On Time
+United Airlines,8,IAD,IAD,4.8,12.2,0,On Time
+United Airlines,3,EWR,BOS,6.3,9.3,0,On Time
+United Airlines,5,IAH,ATL,6.2,3.3,0,On Time
+United Airlines,5,IAD,SFO,19.5,9.9,0,Carrier
+United Airlines,6,IAH,LAX,17.1,21.8,0,National Air System
+United Airlines,10,DEN,IAD,18.0,24.8,0,Carrier
+United Airlines,3,IAH,LAX,6.7,16.7,0,On Time
+United Airlines,7,ORD,IAD,24.7,46.8,0,Late Aircraft
+United Airlines,8,IAD,LAX,13.4,-5.3,0,On Time
+United Airlines,1,IAH,IAD,18.1,20.4,0,Security
+United Airlines,8,LAX,LAX,8.6,23.5,0,On Time
+United Airlines,3,EWR,BOS,26.5,28.3,0,Late Aircraft
+United Airlines,1,EWR,ORD,16.8,-3.6,0,Weather
+United Airlines,12,EWR,SFO,8.2,-1.7,0,On Time
+United Airlines,12,DEN,LAS,14.5,20.8,0,On Time
+United Airlines,10,ORD,ATL,11.1,17.0,0,On Time
+United Airlines,5,LAX,IAH,12.1,21.8,0,On Time
+United Airlines,2,IAH,MCO,32.1,27.3,0,Carrier
+United Airlines,9,IAD,LAS,-0.5,5.1,0,On Time
+United Airlines,6,EWR,MCO,41.2,34.7,0,Security
+United Airlines,2,LAX,SFO,7.2,,1,Cancelled
+United Airlines,7,SFO,LAS,8.1,11.6,0,On Time
+United Airlines,1,SFO,LAX,5.7,0.5,0,On Time
+United Airlines,11,LAX,LAX,12.5,31.1,0,On Time
+United Airlines,4,SFO,IAH,-0.6,-14.7,0,On Time
+United Airlines,8,DEN,MCO,8.7,10.3,0,On Time
+United Airlines,5,EWR,ATL,11.2,5.8,0,On Time
+United Airlines,7,EWR,SFO,34.4,55.7,0,Weather
+United Airlines,7,IAD,LAX,19.8,28.8,0,Carrier
+United Airlines,3,DEN,ORD,3.6,0.1,0,On Time
+United Airlines,12,SFO,BOS,18.4,18.6,0,Late Aircraft
+United Airlines,10,IAH,BOS,5.3,26.9,0,On Time
+United Airlines,12,EWR,IAD,9.2,2.7,0,On Time
+United Airlines,11,EWR,ATL,33.6,19.0,0,Weather
+United Airlines,8,SFO,BOS,31.7,37.6,0,Carrier
+United Airlines,12,IAH,IAD,10.6,16.7,0,On Time
+United Airlines,2,EWR,MCO,8.9,,1,Cancelled
+United Airlines,3,IAH,LAX,-3.7,6.0,0,On Time
+United Airlines,1,EWR,LAX,18.1,38.8,0,Carrier
+United Airlines,5,DEN,ORD,9.2,-5.0,0,On Time
+United Airlines,6,ORD,LAS,7.8,-1.2,0,On Time
+United Airlines,4,SFO,BOS,7.4,17.0,0,On Time
+United Airlines,10,ORD,MCO,13.4,5.3,0,On Time
+United Airlines,5,IAH,DEN,-0.5,-12.1,0,On Time
+United Airlines,4,EWR,BOS,6.7,28.4,0,On Time
+United Airlines,7,EWR,ATL,14.6,1.4,0,On Time
+United Airlines,3,IAH,LAS,-1.9,-2.4,0,On Time
+United Airlines,10,IAH,BOS,1.8,4.2,0,On Time
+United Airlines,2,DEN,MCO,-1.3,14.8,0,On Time
+United Airlines,12,ORD,BOS,11.2,-4.5,0,On Time
+United Airlines,10,SFO,ATL,3.3,10.5,0,On Time
+United Airlines,3,LAX,DEN,2.7,-3.2,0,On Time
+United Airlines,1,SFO,SFO,13.6,22.9,0,On Time
+United Airlines,10,EWR,IAH,0.9,-5.2,0,On Time
+United Airlines,9,IAH,DEN,-3.4,15.3,0,On Time
+United Airlines,9,EWR,IAD,3.0,-3.0,0,On Time
+United Airlines,10,EWR,BOS,0.6,-21.0,0,On Time
+United Airlines,2,IAD,LAX,12.8,7.9,0,On Time
+United Airlines,5,EWR,ORD,4.2,4.6,0,On Time
+United Airlines,2,IAH,LAX,6.9,20.7,0,On Time
+United Airlines,11,DEN,DEN,1.6,-8.0,0,On Time
+United Airlines,8,SFO,LAX,10.5,1.1,0,On Time
+United Airlines,5,DEN,MCO,5.9,18.5,0,On Time
+United Airlines,1,EWR,LAX,15.3,4.5,0,Carrier
+United Airlines,5,ORD,LAS,-1.2,0.0,0,On Time
+United Airlines,5,IAH,SFO,2.6,4.0,0,On Time
+United Airlines,9,EWR,BOS,2.7,7.9,0,On Time
+United Airlines,8,ORD,LAX,12.3,7.8,0,On Time
+United Airlines,11,EWR,ATL,7.8,1.5,0,On Time
+United Airlines,7,EWR,SFO,38.9,45.2,0,Weather
+United Airlines,2,IAH,SFO,15.3,9.3,0,Late Aircraft
+United Airlines,9,EWR,LAX,11.7,1.1,0,On Time
+United Airlines,10,DEN,SFO,1.1,16.4,0,On Time
+United Airlines,7,SFO,ORD,21.7,29.6,0,Weather
+United Airlines,10,LAX,LAX,2.8,23.5,0,On Time
+United Airlines,7,EWR,MCO,36.8,47.6,0,National Air System
+United Airlines,7,EWR,DEN,26.0,16.3,0,National Air System
+United Airlines,6,EWR,LAS,13.5,17.5,0,On Time
+United Airlines,1,DEN,IAH,25.5,18.3,0,Late Aircraft
+United Airlines,2,SFO,IAD,7.1,-6.4,0,On Time
+United Airlines,1,EWR,SFO,36.2,,1,Cancelled
+United Airlines,8,IAD,MCO,30.5,43.3,0,Carrier
+United Airlines,5,EWR,BOS,10.8,16.5,0,On Time
+United Airlines,7,DEN,BOS,2.8,-8.1,0,On Time
+United Airlines,11,SFO,IAD,11.1,9.3,0,On Time
+United Airlines,4,LAX,LAS,-3.6,-2.0,0,On Time
+United Airlines,6,SFO,SFO,8.9,-5.0,0,On Time
+United Airlines,10,LAX,ORD,-0.7,9.4,0,On Time
+United Airlines,4,ORD,IAD,-1.6,-0.9,0,On Time
+United Airlines,2,LAX,LAS,9.1,-1.8,0,On Time
+United Airlines,4,EWR,SFO,3.3,-8.2,0,On Time
+United Airlines,3,LAX,MCO,1.4,15.4,0,On Time
+United Airlines,12,DEN,DEN,7.4,6.6,0,On Time
+United Airlines,10,LAX,ORD,7.7,22.6,0,On Time
+United Airlines,8,IAH,IAH,14.9,33.6,0,On Time
+United Airlines,11,DEN,BOS,4.9,18.1,0,On Time
+United Airlines,10,IAH,ATL,8.2,5.9,0,On Time
+United Airlines,3,SFO,MCO,18.6,-3.4,0,Late Aircraft
+United Airlines,11,EWR,BOS,2.3,8.4,0,On Time
+United Airlines,7,EWR,LAX,12.1,36.0,0,On Time
+United Airlines,10,EWR,ATL,2.1,4.7,0,On Time
+United Airlines,11,EWR,BOS,7.6,-9.3,0,On Time
+United Airlines,5,LAX,LAS,-7.0,-10.7,0,On Time
+United Airlines,2,EWR,ORD,2.3,3.5,0,On Time
+United Airlines,4,IAD,BOS,-0.4,-8.4,0,On Time
+United Airlines,6,ORD,IAH,9.4,-13.2,0,On Time
+United Airlines,10,EWR,DEN,23.9,25.9,0,Weather
+United Airlines,11,SFO,LAS,10.4,5.6,0,On Time
+United Airlines,1,DEN,MCO,11.9,32.6,0,On Time
+United Airlines,7,IAH,MCO,84.1,88.1,0,Weather
+United Airlines,6,DEN,MCO,1.3,9.0,0,On Time
+United Airlines,4,SFO,MCO,26.1,27.9,0,Late Aircraft
+United Airlines,2,EWR,DEN,11.8,15.7,0,On Time
+United Airlines,5,IAD,BOS,0.1,-13.4,0,On Time
+United Airlines,12,IAD,SFO,7.1,-0.3,0,On Time
+United Airlines,5,DEN,BOS,6.1,20.0,0,On Time
+United Airlines,7,EWR,LAX,13.1,,1,Cancelled
+United Airlines,9,SFO,ORD,-1.7,-2.7,0,On Time
+United Airlines,5,EWR,ATL,4.4,12.3,0,On Time
+United Airlines,12,EWR,SFO,19.4,,1,Cancelled
+United Airlines,12,ORD,SFO,19.8,42.7,0,Weather
+United Airlines,4,IAH,BOS,26.2,30.8,0,Security
+United Airlines,7,LAX,SFO,12.0,4.4,0,On Time
+United Airlines,5,SFO,IAD,19.5,21.3,0,Carrier
+United Airlines,4,SFO,IAD,3.7,12.8,0,On Time
+United Airlines,1,IAH,LAX,6.7,19.7,0,On Time
+United Airlines,8,ORD,ATL,12.3,-0.9,0,On Time
+United Airlines,7,ORD,IAH,15.1,20.6,0,Late Aircraft
+United Airlines,1,IAD,DEN,15.9,9.9,0,Carrier
+United Airlines,4,EWR,BOS,4.9,2.2,0,On Time
+United Airlines,11,LAX,DEN,1.4,12.9,0,On Time
+United Airlines,4,DEN,IAH,13.0,23.5,0,On Time
+United Airlines,3,IAH,BOS,12.0,8.2,0,On Time
+United Airlines,7,SFO,BOS,30.1,31.5,0,Security
+United Airlines,12,IAH,ATL,6.9,4.5,0,On Time
+United Airlines,4,LAX,DEN,1.4,33.3,0,On Time
+United Airlines,9,IAD,IAD,13.5,19.3,0,On Time
+United Airlines,10,IAH,MCO,-0.2,-5.6,0,On Time
+United Airlines,4,ORD,DEN,11.3,27.5,0,On Time
+United Airlines,9,DEN,ORD,1.7,18.3,0,On Time
+United Airlines,5,IAD,ORD,6.1,27.0,0,On Time
+United Airlines,8,EWR,BOS,9.2,,1,Cancelled
+United Airlines,8,DEN,MCO,11.9,22.0,0,On Time
+United Airlines,7,DEN,LAS,24.3,23.8,0,Carrier
+United Airlines,2,SFO,IAH,16.9,17.9,0,Carrier
+United Airlines,11,EWR,LAX,6.1,6.2,0,On Time
+United Airlines,5,SFO,MCO,26.5,25.5,0,Carrier
+United Airlines,3,IAD,LAX,15.3,30.7,0,Weather
+United Airlines,1,EWR,DEN,5.4,8.4,0,On Time
+United Airlines,8,EWR,DEN,12.4,25.1,0,On Time
+United Airlines,9,IAD,LAX,-3.4,6.4,0,On Time
+United Airlines,1,EWR,IAH,15.3,7.3,0,Carrier
+United Airlines,7,LAX,MCO,7.1,-7.1,0,On Time
+United Airlines,4,IAH,LAS,-6.3,-15.7,0,On Time
+United Airlines,8,EWR,BOS,15.6,14.3,0,Weather
+United Airlines,3,LAX,ATL,12.5,16.8,0,On Time
+United Airlines,9,IAH,DEN,4.1,0.6,0,On Time
+United Airlines,6,IAH,ORD,16.3,26.3,0,Weather
+United Airlines,12,ORD,IAH,14.9,12.6,0,On Time
+United Airlines,3,DEN,ATL,10.3,15.9,0,On Time
+United Airlines,5,EWR,LAS,10.7,14.9,0,On Time
+United Airlines,2,IAH,SFO,6.2,26.5,0,On Time
+United Airlines,12,IAD,BOS,12.0,5.2,0,On Time
+United Airlines,11,ORD,DEN,26.8,51.9,0,Carrier
+United Airlines,4,DEN,BOS,8.9,6.0,0,On Time
+United Airlines,8,ORD,ATL,7.1,-3.3,0,On Time
+United Airlines,10,SFO,BOS,5.8,6.6,0,On Time
+United Airlines,7,EWR,SFO,19.2,54.6,0,Weather
+United Airlines,7,IAD,ATL,10.0,22.0,0,On Time
+United Airlines,4,IAH,DEN,-6.3,2.7,0,On Time
+United Airlines,2,EWR,MCO,6.5,17.5,0,On Time
+United Airlines,11,EWR,ORD,9.1,4.4,0,On Time
+United Airlines,11,EWR,ATL,35.9,42.2,0,National Air System
+United Airlines,8,IAH,IAD,15.7,18.7,0,Late Aircraft
+United Airlines,5,ORD,SFO,-3.3,17.8,0,On Time
+United Airlines,5,LAX,ATL,2.4,4.3,0,On Time
+United Airlines,9,IAH,ATL,18.0,17.2,0,Late Aircraft
+United Airlines,11,EWR,IAD,8.1,-0.5,0,On Time
+United Airlines,11,DEN,DEN,18.1,22.5,0,Late Aircraft
+United Airlines,10,SFO,ATL,-3.2,2.7,0,On Time
+United Airlines,8,EWR,ORD,5.3,-3.7,0,On Time
+United Airlines,2,EWR,BOS,25.2,32.7,0,Weather
+United Airlines,3,EWR,DEN,4.8,10.1,0,On Time
+United Airlines,11,SFO,ORD,6.3,19.4,0,On Time
+United Airlines,8,DEN,DEN,12.8,27.9,0,On Time
+United Airlines,1,IAH,ORD,11.3,15.2,0,On Time
+United Airlines,2,LAX,SFO,-3.3,-10.7,0,On Time
+United Airlines,8,LAX,ORD,6.6,1.3,0,On Time
+United Airlines,1,DEN,LAX,7.7,28.3,0,On Time
+United Airlines,3,LAX,ORD,7.3,12.0,0,On Time
+United Airlines,7,EWR,MCO,10.0,30.5,0,On Time
+United Airlines,9,EWR,MCO,6.6,14.6,0,On Time
+United Airlines,8,ORD,IAH,9.0,19.5,0,On Time
+United Airlines,4,EWR,LAX,10.1,22.5,0,On Time
+United Airlines,9,DEN,LAX,15.6,6.4,0,Carrier
+United Airlines,4,IAD,BOS,0.7,6.8,0,On Time
+United Airlines,5,EWR,LAX,0.3,-9.1,0,On Time
+United Airlines,9,EWR,BOS,3.3,3.5,0,On Time
+United Airlines,8,IAH,IAH,32.3,41.7,0,Carrier
+United Airlines,11,IAD,IAH,1.5,-5.8,0,On Time
+United Airlines,8,ORD,SFO,6.0,,1,Cancelled
+United Airlines,7,IAH,MCO,8.3,-3.7,0,On Time
+United Airlines,2,EWR,ORD,11.5,25.9,0,On Time
+United Airlines,5,EWR,ORD,4.4,0.8,0,On Time
+United Airlines,4,IAD,IAD,-5.2,-12.5,0,On Time
+United Airlines,4,IAD,IAD,6.0,-5.4,0,On Time
+United Airlines,12,EWR,LAS,18.1,15.3,0,National Air System
+United Airlines,6,IAD,DEN,17.9,1.8,0,Security
+United Airlines,11,DEN,SFO,8.9,6.4,0,On Time
+United Airlines,8,LAX,LAS,30.6,44.6,0,Weather
+United Airlines,10,IAH,LAS,10.8,11.9,0,On Time
+United Airlines,7,IAH,ATL,16.4,7.6,0,Carrier
+United Airlines,8,IAH,ATL,24.2,29.5,0,Carrier
+United Airlines,7,DEN,LAS,12.4,16.8,0,On Time
+United Airlines,3,EWR,LAX,6.7,29.3,0,On Time
+United Airlines,9,EWR,DEN,10.9,21.8,0,On Time
+United Airlines,4,ORD,SFO,-4.4,1.7,0,On Time
+United Airlines,1,SFO,LAS,10.4,22.5,0,On Time
+United Airlines,8,EWR,ORD,15.4,17.1,0,Weather
+United Airlines,3,SFO,DEN,9.0,11.2,0,On Time
+United Airlines,12,IAD,ATL,22.1,41.7,0,Weather
+United Airlines,12,EWR,ORD,21.7,8.3,0,Carrier
+United Airlines,11,SFO,ATL,4.3,17.0,0,On Time
+United Airlines,5,IAH,ATL,11.8,13.7,0,On Time
+United Airlines,1,LAX,DEN,26.9,27.0,0,Security
+United Airlines,12,EWR,ATL,27.5,25.0,0,Weather
+United Airlines,6,SFO,IAH,5.6,10.1,0,On Time
+United Airlines,12,LAX,MCO,16.6,19.2,0,National Air System
+United Airlines,12,IAD,IAH,4.1,3.0,0,On Time
+United Airlines,11,SFO,MCO,7.0,3.0,0,On Time
+United Airlines,5,IAH,IAD,6.7,-9.4,0,On Time
+United Airlines,6,DEN,IAD,13.4,9.2,0,On Time
+United Airlines,11,LAX,ATL,18.2,16.1,0,National Air System
+United Airlines,5,DEN,SFO,23.0,27.5,0,Late Aircraft
+United Airlines,3,EWR,SFO,12.7,35.3,0,On Time
+United Airlines,7,IAD,MCO,8.5,5.3,0,On Time
+United Airlines,12,SFO,ORD,3.7,-3.5,0,On Time
+United Airlines,9,SFO,DEN,19.9,15.8,0,Late Aircraft
+United Airlines,8,EWR,ATL,15.5,20.0,0,Late Aircraft
+United Airlines,2,DEN,DEN,6.9,15.8,0,On Time
+United Airlines,8,IAH,IAH,11.5,21.8,0,On Time
+United Airlines,12,DEN,SFO,15.2,26.5,0,Late Aircraft
+United Airlines,3,EWR,LAX,12.5,25.2,0,On Time
+United Airlines,7,DEN,IAH,9.1,9.3,0,On Time
+United Airlines,11,IAD,IAH,6.4,29.9,0,On Time
+United Airlines,9,EWR,MCO,3.9,3.4,0,On Time
+United Airlines,9,IAD,BOS,-1.7,2.4,0,On Time
+United Airlines,9,IAH,IAH,-1.7,,1,Cancelled
+United Airlines,5,LAX,ATL,2.3,11.0,0,On Time
+United Airlines,5,SFO,LAS,-0.7,-20.1,0,On Time
+United Airlines,10,DEN,LAS,-7.7,-4.6,0,On Time
+United Airlines,10,SFO,ATL,2.4,14.0,0,On Time
+United Airlines,11,LAX,BOS,-0.2,-10.6,0,On Time
+United Airlines,11,IAH,BOS,8.1,18.6,0,On Time
+United Airlines,7,ORD,MCO,8.9,15.8,0,On Time
+United Airlines,7,DEN,SFO,15.4,30.2,0,Late Aircraft
+United Airlines,10,LAX,DEN,-3.8,-7.7,0,On Time
+United Airlines,8,SFO,BOS,4.1,17.1,0,On Time
+United Airlines,9,SFO,LAX,4.4,9.0,0,On Time
+United Airlines,10,IAH,MCO,0.1,20.8,0,On Time
+United Airlines,11,LAX,IAD,-0.5,30.4,0,On Time
+United Airlines,5,EWR,ORD,15.8,34.2,0,Weather
+United Airlines,6,DEN,IAD,4.8,12.6,0,On Time
+United Airlines,2,EWR,MCO,7.1,33.3,0,On Time
+United Airlines,8,ORD,IAH,23.2,32.2,0,Security
+United Airlines,1,ORD,DEN,14.0,7.9,0,On Time
+United Airlines,7,IAH,ORD,4.4,7.0,0,On Time
+United Airlines,7,SFO,IAD,10.7,21.3,0,On Time
+United Airlines,4,ORD,ORD,-2.0,9.3,0,On Time
+United Airlines,8,IAH,LAX,20.2,11.9,0,Late Aircraft
+United Airlines,1,EWR,LAX,21.2,13.3,0,Late Aircraft
+United Airlines,1,ORD,LAX,31.9,31.5,0,National Air System
+United Airlines,10,EWR,MCO,39.2,47.5,0,Carrier
+United Airlines,5,EWR,DEN,3.9,,1,Cancelled
+United Airlines,2,DEN,MCO,14.1,18.5,0,On Time
+United Airlines,7,DEN,LAS,1.8,-3.5,0,On Time
+United Airlines,10,DEN,IAH,4.8,25.2,0,On Time
+United Airlines,4,IAH,IAH,7.1,-0.6,0,On Time
+United Airlines,8,ORD,LAX,7.1,23.1,0,On Time
+United Airlines,2,LAX,LAS,2.5,12.9,0,On Time
+United Airlines,1,IAH,BOS,16.3,32.1,0,Carrier
+United Airlines,7,IAH,BOS,15.3,13.9,0,Weather
+United Airlines,7,EWR,LAX,36.2,37.8,0,Weather
+United Airlines,8,ORD,IAD,30.9,34.5,0,National Air System
+United Airlines,9,ORD,MCO,-3.6,-5.4,0,On Time
+United Airlines,12,IAH,LAX,7.4,12.7,0,On Time
+United Airlines,7,DEN,SFO,4.6,23.4,0,On Time
+United Airlines,5,DEN,ORD,10.6,0.6,0,On Time
+United Airlines,10,DEN,IAH,5.7,2.1,0,On Time
+United Airlines,4,SFO,BOS,-1.1,-5.8,0,On Time
+United Airlines,6,LAX,ATL,5.6,7.7,0,On Time
+United Airlines,2,SFO,BOS,22.9,24.5,0,Weather
+United Airlines,1,IAD,IAH,4.1,14.8,0,On Time
+United Airlines,12,EWR,ORD,6.4,9.7,0,On Time
+United Airlines,11,EWR,IAH,5.5,11.5,0,On Time
+United Airlines,9,EWR,ATL,32.3,39.3,0,Weather
+United Airlines,6,DEN,LAX,21.7,27.2,0,Weather
+United Airlines,3,LAX,LAS,-4.3,5.7,0,On Time
+United Airlines,3,EWR,ATL,9.8,11.6,0,On Time
+United Airlines,4,IAD,IAH,12.8,32.3,0,On Time
+United Airlines,7,EWR,IAH,7.3,35.7,0,On Time
+United Airlines,9,IAD,SFO,14.3,24.4,0,On Time
+United Airlines,8,ORD,SFO,17.2,22.5,0,Carrier
+United Airlines,4,EWR,DEN,3.2,12.4,0,On Time
+United Airlines,12,IAH,SFO,16.9,,1,Cancelled
+United Airlines,9,ORD,MCO,7.8,12.6,0,On Time
+United Airlines,7,ORD,LAS,16.5,12.2,0,Late Aircraft
+United Airlines,8,ORD,ORD,14.5,22.6,0,On Time
+United Airlines,6,LAX,ATL,5.4,1.1,0,On Time
+United Airlines,4,DEN,IAH,-1.7,-2.1,0,On Time
+United Airlines,5,ORD,DEN,3.4,-12.3,0,On Time
+United Airlines,10,DEN,DEN,3.6,-5.1,0,On Time
+United Airlines,1,SFO,ORD,15.6,22.1,0,National Air System
+United Airlines,2,ORD,LAS,33.8,28.1,0,Carrier
+United Airlines,1,IAH,ATL,9.2,22.8,0,On Time
+United Airlines,1,EWR,BOS,18.4,11.9,0,Weather
+United Airlines,11,EWR,SFO,21.1,28.6,0,Late Aircraft
+United Airlines,9,SFO,LAX,12.2,7.6,0,On Time
+United Airlines,7,EWR,DEN,10.2,17.1,0,On Time
+United Airlines,2,IAH,SFO,22.4,10.1,0,Carrier
+United Airlines,7,SFO,SFO,25.8,24.3,0,Carrier
+United Airlines,7,EWR,MCO,17.3,11.8,0,Security
+United Airlines,3,DEN,LAS,-2.5,9.3,0,On Time
+United Airlines,6,ORD,LAX,13.4,21.0,0,On Time
+United Airlines,6,IAD,BOS,2.7,-6.6,0,On Time
+United Airlines,8,IAH,IAH,28.6,29.6,0,Weather
+United Airlines,8,LAX,MCO,6.8,,1,Cancelled
+United Airlines,1,DEN,SFO,5.0,17.5,0,On Time
+United Airlines,5,EWR,SFO,24.3,40.0,0,Carrier
+United Airlines,8,DEN,IAD,25.3,13.9,0,Carrier
+United Airlines,7,IAD,LAX,14.2,25.5,0,On Time
+United Airlines,11,DEN,LAX,27.3,22.1,0,Late Aircraft
+United Airlines,8,LAX,IAD,5.1,5.6,0,On Time
+United Airlines,3,LAX,LAX,6.2,9.5,0,On Time
+United Airlines,2,EWR,SFO,6.1,27.3,0,On Time
+United Airlines,8,EWR,DEN,27.9,20.9,0,Late Aircraft
+United Airlines,1,DEN,ATL,18.3,29.6,0,Late Aircraft
+United Airlines,8,IAH,SFO,32.7,24.0,0,Carrier
+United Airlines,12,LAX,MCO,11.2,1.8,0,On Time
+United Airlines,8,IAD,LAS,38.5,41.8,0,National Air System
+United Airlines,6,ORD,IAD,6.8,10.0,0,On Time
+United Airlines,8,EWR,BOS,15.8,-9.5,0,Weather
+United Airlines,6,SFO,IAH,6.9,21.5,0,On Time
+United Airlines,7,ORD,BOS,14.9,-3.5,0,On Time
+United Airlines,12,LAX,SFO,5.3,6.8,0,On Time
+United Airlines,6,IAH,MCO,22.9,39.2,0,Weather
+United Airlines,12,DEN,SFO,15.6,40.7,0,Weather
+United Airlines,11,EWR,LAS,5.4,4.8,0,On Time
+United Airlines,3,DEN,DEN,11.5,0.2,0,On Time
+United Airlines,1,IAH,IAH,25.9,41.8,0,Weather
+United Airlines,2,DEN,LAS,12.6,24.3,0,On Time
+United Airlines,1,EWR,IAD,4.3,2.4,0,On Time
+United Airlines,2,SFO,IAD,8.0,4.8,0,On Time
+United Airlines,9,LAX,SFO,10.0,5.8,0,On Time
+United Airlines,2,EWR,MCO,10.3,9.9,0,On Time
+United Airlines,5,EWR,LAS,1.7,7.9,0,On Time
+United Airlines,11,EWR,ORD,25.6,22.9,0,National Air System
+United Airlines,1,DEN,MCO,5.0,3.6,0,On Time
+United Airlines,10,DEN,DEN,22.0,31.4,0,Security
+United Airlines,4,DEN,IAD,-0.5,-12.3,0,On Time
+United Airlines,2,EWR,SFO,9.6,8.8,0,On Time
+United Airlines,9,IAH,LAX,-1.0,-14.8,0,On Time
+United Airlines,8,DEN,IAD,9.9,14.0,0,On Time
+United Airlines,11,IAH,IAH,11.4,-5.0,0,On Time
+United Airlines,9,IAD,ATL,-3.1,8.8,0,On Time
+United Airlines,10,EWR,LAX,1.2,-8.9,0,On Time
+United Airlines,4,SFO,SFO,-3.7,-18.4,0,On Time
+United Airlines,3,IAH,ORD,-6.0,-6.6,0,On Time
+United Airlines,9,IAH,LAX,-4.6,15.5,0,On Time
+United Airlines,10,SFO,IAH,1.4,11.5,0,On Time
+United Airlines,12,SFO,MCO,14.7,-1.5,0,On Time
+United Airlines,6,IAD,ORD,14.8,,1,Cancelled
+United Airlines,5,EWR,IAD,9.3,8.3,0,On Time
+United Airlines,10,EWR,ORD,24.8,50.2,0,Carrier
+United Airlines,5,SFO,LAS,27.5,21.1,0,National Air System
+United Airlines,12,DEN,IAH,9.1,2.8,0,On Time
+United Airlines,11,ORD,LAX,3.0,21.3,0,On Time
+United Airlines,6,EWR,LAS,45.0,49.9,0,National Air System
+United Airlines,9,EWR,ORD,21.1,,1,Cancelled
+United Airlines,9,LAX,LAS,14.9,10.6,0,On Time
+United Airlines,2,EWR,BOS,8.2,10.2,0,On Time
+United Airlines,11,ORD,IAH,17.9,34.1,0,Security
+United Airlines,7,EWR,DEN,17.4,19.0,0,Carrier
+United Airlines,10,ORD,MCO,4.6,18.8,0,On Time
+United Airlines,5,EWR,ORD,7.6,14.5,0,On Time
+United Airlines,11,IAH,IAH,11.9,4.5,0,On Time
+United Airlines,6,EWR,DEN,33.4,36.2,0,Weather
+United Airlines,1,LAX,DEN,38.0,50.8,0,Carrier
+United Airlines,11,EWR,SFO,9.2,18.9,0,On Time
+United Airlines,2,DEN,LAS,8.9,11.5,0,On Time
+United Airlines,5,LAX,DEN,2.4,-13.5,0,On Time
+United Airlines,12,DEN,BOS,15.2,0.2,0,National Air System
+United Airlines,12,DEN,IAH,9.5,-3.3,0,On Time
+United Airlines,8,ORD,ATL,8.5,6.4,0,On Time
+United Airlines,8,ORD,ATL,10.2,9.4,0,On Time
+United Airlines,6,DEN,ORD,7.3,-4.5,0,On Time
+United Airlines,5,IAD,IAD,2.0,15.2,0,On Time
+United Airlines,5,DEN,LAS,-4.4,-14.0,0,On Time
+United Airlines,9,DEN,IAD,-0.6,-11.3,0,On Time
+United Airlines,9,SFO,DEN,9.1,13.0,0,On Time
+United Airlines,10,IAH,IAH,7.0,19.7,0,On Time
+United Airlines,10,EWR,ORD,10.4,33.9,0,On Time
+United Airlines,2,DEN,LAX,22.8,31.6,0,Carrier
+United Airlines,7,IAD,DEN,15.5,34.3,0,Weather
+United Airlines,1,EWR,LAS,27.3,18.2,0,Weather
+United Airlines,7,SFO,ATL,44.1,68.7,0,Weather
+United Airlines,6,EWR,SFO,25.2,9.6,0,Late Aircraft
+United Airlines,11,DEN,IAH,-0.4,-2.4,0,On Time
+United Airlines,5,EWR,MCO,10.8,19.4,0,On Time
+United Airlines,2,IAH,IAD,8.4,-4.7,0,On Time
+United Airlines,3,SFO,ORD,23.9,17.6,0,National Air System
+United Airlines,10,ORD,IAD,4.3,-3.6,0,On Time
+United Airlines,8,DEN,IAH,5.8,,1,Cancelled
+United Airlines,2,SFO,IAD,5.7,22.9,0,On Time
+United Airlines,2,IAD,IAH,-0.3,2.9,0,On Time
+United Airlines,9,EWR,IAD,-2.7,-4.3,0,On Time
+United Airlines,2,IAH,BOS,33.9,8.1,0,Late Aircraft
+United Airlines,10,EWR,LAX,8.4,16.1,0,On Time
+United Airlines,9,IAD,DEN,-3.9,7.0,0,On Time
+United Airlines,2,IAD,DEN,27.6,13.6,0,National Air System
+United Airlines,2,DEN,LAS,31.1,33.4,0,Carrier
+United Airlines,12,LAX,MCO,12.7,17.6,0,On Time
+United Airlines,5,IAH,MCO,-4.6,8.0,0,On Time
+United Airlines,5,DEN,LAS,-0.1,-4.3,0,On Time
+United Airlines,10,EWR,SFO,6.5,0.7,0,On Time
+United Airlines,12,SFO,DEN,13.6,12.0,0,On Time
+United Airlines,12,EWR,SFO,9.6,25.4,0,On Time
+United Airlines,9,LAX,IAH,13.3,26.7,0,On Time
+United Airlines,6,SFO,IAH,3.3,6.1,0,On Time
+United Airlines,2,SFO,ATL,21.6,34.8,0,Weather
+United Airlines,10,EWR,IAD,23.8,3.1,0,Weather
+United Airlines,7,ORD,MCO,10.5,21.4,0,On Time
+United Airlines,6,ORD,ATL,12.7,4.5,0,On Time
+United Airlines,11,ORD,LAX,27.0,47.7,0,Carrier
+United Airlines,2,EWR,LAS,18.6,11.0,0,Weather
+United Airlines,7,IAD,LAS,8.7,3.2,0,On Time
+United Airlines,1,DEN,IAH,5.5,14.1,0,On Time
+United Airlines,7,ORD,DEN,17.9,27.5,0,Late Aircraft
+United Airlines,1,IAH,SFO,31.7,30.2,0,Weather
+United Airlines,2,IAH,MCO,5.8,12.5,0,On Time
+United Airlines,2,DEN,ATL,4.5,12.5,0,On Time
+United Airlines,8,IAH,SFO,11.6,18.5,0,On Time
+United Airlines,9,IAD,ATL,3.6,2.6,0,On Time
+United Airlines,8,IAH,IAD,14.1,22.2,0,On Time
+United Airlines,12,IAD,LAX,10.7,27.8,0,On Time
+United Airlines,5,LAX,LAX,16.5,7.2,0,Late Aircraft
+United Airlines,4,EWR,SFO,2.4,-3.0,0,On Time
+United Airlines,11,IAD,SFO,11.2,14.5,0,On Time
+United Airlines,4,EWR,SFO,12.6,5.0,0,On Time
+United Airlines,12,LAX,ATL,5.9,-9.1,0,On Time
+United Airlines,1,ORD,IAD,13.1,27.0,0,On Time
+United Airlines,12,LAX,BOS,15.8,-3.5,0,Weather
+United Airlines,1,LAX,SFO,-3.3,-4.3,0,On Time
+United Airlines,11,LAX,DEN,1.0,11.6,0,On Time
+United Airlines,7,SFO,MCO,32.6,38.3,0,Carrier
+United Airlines,12,ORD,MCO,9.1,8.2,0,On Time
+United Airlines,2,EWR,ATL,5.1,-2.9,0,On Time
+United Airlines,7,IAH,SFO,1.9,8.3,0,On Time
+United Airlines,12,EWR,IAH,9.6,2.7,0,On Time
+United Airlines,7,SFO,LAS,12.4,18.1,0,On Time
+United Airlines,8,ORD,BOS,5.8,10.2,0,On Time
+United Airlines,9,IAD,DEN,9.7,14.2,0,On Time
+United Airlines,6,DEN,IAD,5.8,2.4,0,On Time
+United Airlines,8,LAX,IAH,14.1,37.5,0,On Time
+United Airlines,8,EWR,LAX,32.8,39.4,0,Carrier
+United Airlines,11,LAX,IAH,22.7,22.9,0,Late Aircraft
+United Airlines,1,IAD,ATL,10.0,15.6,0,On Time
+United Airlines,4,IAH,BOS,-3.7,-8.4,0,On Time
+United Airlines,12,DEN,ORD,10.9,10.0,0,On Time
+United Airlines,11,SFO,ORD,12.3,39.2,0,On Time
+United Airlines,6,EWR,SFO,52.0,47.3,0,Carrier
+United Airlines,8,IAH,SFO,1.9,4.1,0,On Time
+United Airlines,4,IAH,ATL,2.9,1.3,0,On Time
+United Airlines,3,EWR,IAD,14.3,6.9,0,On Time
+United Airlines,6,ORD,SFO,14.2,21.4,0,On Time
+United Airlines,5,EWR,LAS,10.2,13.6,0,On Time
+United Airlines,8,EWR,BOS,11.1,23.2,0,On Time
+United Airlines,2,EWR,ATL,22.0,33.1,0,Carrier
+United Airlines,12,IAD,MCO,11.6,23.6,0,On Time
+United Airlines,12,DEN,LAX,13.2,7.0,0,On Time
+United Airlines,9,IAD,ATL,14.5,23.9,0,On Time
+United Airlines,7,IAH,ATL,8.9,18.6,0,On Time
+United Airlines,5,ORD,ORD,19.8,12.6,0,Weather
+United Airlines,10,IAH,DEN,-4.3,-4.5,0,On Time
+United Airlines,9,IAH,IAD,5.7,-5.9,0,On Time
+United Airlines,3,EWR,DEN,2.8,12.5,0,On Time
+United Airlines,11,DEN,LAS,0.5,10.2,0,On Time
+United Airlines,10,EWR,MCO,32.5,49.8,0,Weather
+United Airlines,12,DEN,ORD,3.9,4.6,0,On Time
+United Airlines,9,DEN,MCO,3.8,11.3,0,On Time
+United Airlines,8,EWR,LAS,8.6,21.5,0,On Time
+United Airlines,6,EWR,DEN,29.7,25.2,0,Weather
+United Airlines,12,SFO,ATL,10.3,4.2,0,On Time
+United Airlines,11,IAH,SFO,18.4,14.2,0,Late Aircraft
+United Airlines,1,EWR,SFO,17.9,17.4,0,Late Aircraft
+United Airlines,1,IAD,IAH,38.7,33.0,0,Weather
+United Airlines,6,EWR,LAX,7.9,4.1,0,On Time
+United Airlines,10,SFO,IAD,-1.0,10.8,0,On Time
+United Airlines,12,IAD,LAS,21.7,23.7,0,Late Aircraft
+United Airlines,3,EWR,LAX,11.2,17.3,0,On Time
+United Airlines,8,EWR,IAD,14.4,11.9,0,On Time
+United Airlines,6,EWR,LAX,42.8,39.6,0,Late Aircraft
+United Airlines,12,ORD,DEN,13.2,19.1,0,On Time
+United Airlines,11,EWR,IAD,6.9,11.2,0,On Time
+United Airlines,11,SFO,DEN,20.6,31.4,0,Late Aircraft
+United Airlines,7,EWR,ATL,16.5,32.5,0,Weather
+United Airlines,6,IAH,ORD,12.1,8.2,0,On Time
+United Airlines,4,IAD,DEN,9.9,21.5,0,On Time
+United Airlines,1,LAX,SFO,14.4,6.6,0,On Time
+United Airlines,11,DEN,LAX,0.9,24.6,0,On Time
+United Airlines,10,ORD,IAH,3.0,-1.9,0,On Time
+United Airlines,12,DEN,BOS,3.3,13.2,0,On Time
+United Airlines,12,IAH,IAD,14.3,6.4,0,On Time
+United Airlines,7,IAH,LAS,35.1,36.6,0,Carrier
+United Airlines,10,EWR,IAH,2.1,20.6,0,On Time
+United Airlines,12,LAX,SFO,2.7,-2.5,0,On Time
+United Airlines,11,IAH,DEN,2.8,27.8,0,On Time
+United Airlines,4,EWR,ORD,6.4,9.3,0,On Time
+United Airlines,6,ORD,ATL,20.5,33.3,0,Late Aircraft
+United Airlines,2,IAH,BOS,4.6,11.6,0,On Time
+United Airlines,12,LAX,MCO,14.5,22.1,0,On Time
+United Airlines,8,SFO,IAH,9.6,-1.7,0,On Time
+United Airlines,4,SFO,ORD,3.8,2.1,0,On Time
+United Airlines,9,EWR,MCO,2.8,17.8,0,On Time
+United Airlines,8,IAH,BOS,4.3,3.9,0,On Time
+United Airlines,5,IAH,LAS,10.9,15.3,0,On Time
+United Airlines,2,EWR,LAS,9.0,-3.5,0,On Time
+United Airlines,9,ORD,LAX,9.3,6.9,0,On Time
+United Airlines,7,SFO,BOS,7.7,21.9,0,On Time
+United Airlines,10,EWR,BOS,8.3,-1.5,0,On Time
+United Airlines,7,DEN,MCO,1.3,11.5,0,On Time
+United Airlines,11,EWR,ORD,9.5,14.3,0,On Time
+United Airlines,7,EWR,IAD,11.2,11.8,0,On Time
+United Airlines,7,EWR,MCO,29.1,29.3,0,Weather
+United Airlines,11,IAD,ATL,-0.3,-2.2,0,On Time
+United Airlines,6,LAX,LAS,10.1,9.1,0,On Time
+United Airlines,2,IAD,LAS,10.2,22.5,0,On Time
+United Airlines,1,IAH,LAX,17.9,16.6,0,Security
+United Airlines,10,EWR,ATL,17.0,38.1,0,National Air System
+United Airlines,8,DEN,LAS,10.7,16.7,0,On Time
+United Airlines,9,IAH,MCO,3.8,1.0,0,On Time
+United Airlines,4,LAX,ATL,16.1,28.8,0,Late Aircraft
+United Airlines,3,EWR,MCO,7.5,16.7,0,On Time
+United Airlines,1,IAH,IAD,8.7,-4.8,0,On Time
+United Airlines,5,EWR,IAD,21.6,14.3,0,Carrier
+United Airlines,8,ORD,LAS,48.4,50.2,0,Carrier
+United Airlines,6,SFO,LAS,15.5,2.7,0,Weather
+United Airlines,6,IAH,ORD,16.2,40.1,0,Weather
+United Airlines,11,ORD,IAD,17.6,28.8,0,Carrier
+United Airlines,5,IAH,IAH,16.4,19.3,0,Weather
+United Airlines,7,IAH,IAH,22.3,21.9,0,Carrier
+United Airlines,10,SFO,LAX,1.1,-1.9,0,On Time
+United Airlines,6,LAX,IAD,14.2,-2.4,0,On Time
+United Airlines,8,IAD,MCO,22.4,8.1,0,Security
+United Airlines,11,SFO,MCO,25.8,47.8,0,Carrier
+United Airlines,12,ORD,SFO,12.1,30.8,0,On Time
+United Airlines,3,SFO,ATL,7.9,5.1,0,On Time
+United Airlines,12,IAH,DEN,15.0,27.1,0,On Time
+United Airlines,7,ORD,IAH,13.5,21.6,0,On Time
+United Airlines,4,LAX,LAS,5.7,14.9,0,On Time
+United Airlines,6,EWR,LAX,69.4,58.1,0,Security
+United Airlines,12,IAD,DEN,9.8,-5.3,0,On Time
+United Airlines,7,IAH,BOS,10.4,25.2,0,On Time
+United Airlines,5,DEN,LAX,-5.6,-22.4,0,On Time
+United Airlines,8,DEN,BOS,2.0,3.5,0,On Time
+United Airlines,4,LAX,IAD,7.8,7.1,0,On Time
+United Airlines,2,DEN,BOS,18.5,16.9,0,National Air System
+United Airlines,2,DEN,BOS,15.8,21.9,0,Weather
+United Airlines,2,EWR,ORD,6.7,2.9,0,On Time
+United Airlines,3,IAH,ORD,11.0,18.0,0,On Time
+United Airlines,3,EWR,ORD,7.2,11.6,0,On Time
+United Airlines,8,SFO,IAD,10.4,34.4,0,On Time
+United Airlines,3,IAH,DEN,-4.6,-15.5,0,On Time
+United Airlines,5,SFO,LAX,0.3,3.6,0,On Time
+United Airlines,11,EWR,LAX,17.0,24.3,0,Late Aircraft
+United Airlines,7,EWR,LAS,19.0,19.4,0,Weather
+United Airlines,8,SFO,ORD,14.6,4.2,0,On Time
+United Airlines,3,EWR,IAD,-1.8,13.8,0,On Time
+United Airlines,3,EWR,LAS,9.7,16.1,0,On Time
+United Airlines,1,EWR,ATL,8.1,-1.6,0,On Time
+United Airlines,3,IAD,LAS,6.1,13.5,0,On Time
+United Airlines,4,SFO,DEN,18.9,38.9,0,Late Aircraft
+United Airlines,3,ORD,IAH,1.9,4.5,0,On Time
+United Airlines,2,ORD,BOS,10.1,13.1,0,On Time
+United Airlines,2,ORD,ORD,35.7,54.4,0,Weather
+United Airlines,6,SFO,IAH,15.6,8.9,0,Weather
+United Airlines,3,DEN,LAS,3.0,23.3,0,On Time
+United Airlines,5,EWR,IAD,2.8,15.5,0,On Time
+United Airlines,7,EWR,BOS,24.4,18.2,0,Weather
+United Airlines,9,EWR,LAX,2.0,-1.7,0,On Time
+United Airlines,1,DEN,MCO,21.6,19.4,0,Weather
+United Airlines,10,SFO,BOS,11.6,-3.7,0,On Time
+United Airlines,8,ORD,DEN,9.3,14.9,0,On Time
+United Airlines,2,EWR,DEN,6.9,1.1,0,On Time
+United Airlines,11,EWR,LAS,7.1,13.1,0,On Time
+United Airlines,12,IAD,ATL,2.1,-7.8,0,On Time
+United Airlines,1,ORD,DEN,13.5,25.7,0,On Time
+United Airlines,4,SFO,DEN,-4.7,5.7,0,On Time
+United Airlines,10,DEN,IAD,2.5,,1,Cancelled
+United Airlines,9,ORD,LAS,4.0,10.6,0,On Time
+United Airlines,3,EWR,BOS,5.7,9.5,0,On Time
+United Airlines,3,EWR,ATL,12.5,,1,Cancelled
+United Airlines,5,DEN,IAH,-0.7,-8.0,0,On Time
+United Airlines,7,SFO,MCO,14.8,16.3,0,On Time
+United Airlines,8,DEN,ORD,25.6,22.2,0,Weather
+United Airlines,5,DEN,LAX,8.7,12.1,0,On Time
+United Airlines,6,EWR,DEN,13.1,21.4,0,On Time
+United Airlines,9,IAD,LAS,3.3,-0.2,0,On Time
+United Airlines,1,SFO,ORD,6.7,6.1,0,On Time
+United Airlines,4,ORD,LAX,3.9,16.6,0,On Time
+United Airlines,9,IAD,LAX,5.0,21.6,0,On Time
+United Airlines,11,DEN,IAH,-0.8,,1,Cancelled
+United Airlines,7,DEN,IAH,2.5,4.1,0,On Time
+United Airlines,7,SFO,IAH,7.4,8.1,0,On Time
+United Airlines,2,LAX,SFO,12.0,20.5,0,On Time
+United Airlines,6,DEN,SFO,17.5,22.8,0,Weather
+United Airlines,7,EWR,LAX,24.2,10.7,0,Weather
+United Airlines,4,ORD,IAH,-0.5,8.2,0,On Time
+United Airlines,4,IAD,IAD,4.0,-1.6,0,On Time
+United Airlines,6,EWR,DEN,13.3,,1,Cancelled
+United Airlines,1,ORD,ORD,8.2,-5.5,0,On Time
+United Airlines,5,IAH,ORD,0.2,1.0,0,On Time
+United Airlines,4,IAH,SFO,5.6,-1.6,0,On Time
+United Airlines,5,DEN,LAX,-1.4,-21.7,0,On Time
+United Airlines,2,IAD,LAS,19.8,19.2,0,Carrier
+United Airlines,11,EWR,BOS,25.0,23.1,0,Carrier
+United Airlines,8,EWR,BOS,20.6,22.1,0,Carrier
+United Airlines,9,EWR,SFO,19.0,15.7,0,Carrier
+United Airlines,10,LAX,LAS,-4.9,16.4,0,On Time
+United Airlines,7,DEN,SFO,24.7,32.9,0,Carrier
+United Airlines,2,ORD,BOS,12.6,10.6,0,On Time
+United Airlines,7,LAX,LAS,6.9,,1,Cancelled
+United Airlines,8,LAX,IAH,6.3,23.4,0,On Time
+United Airlines,9,LAX,LAX,22.2,34.8,0,National Air System
+United Airlines,6,IAD,ORD,19.5,8.5,0,Carrier
+United Airlines,2,ORD,IAD,8.0,1.3,0,On Time
+United Airlines,4,SFO,ATL,-2.9,-7.7,0,On Time
+United Airlines,5,IAH,LAX,17.5,16.1,0,Late Aircraft
+United Airlines,8,LAX,IAH,4.4,1.4,0,On Time
+United Airlines,8,SFO,BOS,10.5,13.8,0,On Time
+United Airlines,5,SFO,IAH,4.0,14.4,0,On Time
+United Airlines,12,DEN,SFO,6.3,18.3,0,On Time
+United Airlines,8,EWR,LAS,14.7,14.4,0,On Time
+United Airlines,4,DEN,ORD,3.1,-10.2,0,On Time
+United Airlines,2,IAD,DEN,5.5,-1.9,0,On Time
+United Airlines,3,IAD,SFO,6.0,3.8,0,On Time
+United Airlines,4,EWR,LAX,28.0,18.5,0,Carrier
+United Airlines,3,EWR,SFO,0.2,14.6,0,On Time
+United Airlines,3,EWR,LAX,9.5,0.7,0,On Time
+United Airlines,4,SFO,DEN,-1.6,7.6,0,On Time
+United Airlines,3,LAX,MCO,-5.1,-18.9,0,On Time
+United Airlines,11,EWR,ORD,21.9,31.5,0,National Air System
+United Airlines,2,IAH,IAD,9.3,10.9,0,On Time
+United Airlines,7,LAX,IAD,2.7,20.8,0,On Time
+United Airlines,6,SFO,ATL,11.7,3.4,0,On Time
+United Airlines,12,DEN,IAH,5.4,2.8,0,On Time
+United Airlines,2,DEN,MCO,5.9,5.2,0,On Time
+United Airlines,6,IAH,IAD,17.9,19.4,0,Weather
+United Airlines,12,ORD,SFO,18.7,18.2,0,Weather
+United Airlines,11,DEN,IAH,4.3,4.0,0,On Time
+United Airlines,10,SFO,MCO,15.6,15.2,0,Weather
+United Airlines,4,LAX,LAS,18.9,1.2,0,Weather
+United Airlines,3,DEN,LAS,10.1,23.0,0,On Time
+United Airlines,8,SFO,IAH,9.2,40.8,0,On Time
+United Airlines,12,EWR,LAX,15.2,21.2,0,Weather
+United Airlines,7,IAH,LAX,30.3,21.9,0,Carrier
+United Airlines,8,EWR,SFO,13.8,6.5,0,On Time
+United Airlines,4,EWR,MCO,13.7,22.8,0,On Time
+United Airlines,10,SFO,MCO,0.2,7.1,0,On Time
+United Airlines,3,IAD,IAH,13.7,13.9,0,On Time
+United Airlines,5,EWR,BOS,2.6,13.1,0,On Time
+United Airlines,6,IAH,LAS,10.5,-7.1,0,On Time
+United Airlines,7,LAX,MCO,16.3,26.8,0,Security
+United Airlines,4,EWR,IAH,31.3,36.7,0,Weather
+United Airlines,2,DEN,DEN,9.1,2.1,0,On Time
+United Airlines,8,SFO,ATL,11.2,,1,Cancelled
+United Airlines,4,DEN,DEN,0.7,4.9,0,On Time
+United Airlines,8,EWR,ORD,26.1,43.2,0,Weather
+United Airlines,3,ORD,SFO,9.4,10.1,0,On Time
+United Airlines,7,SFO,MCO,19.7,14.2,0,Late Aircraft
+United Airlines,7,DEN,ORD,29.0,33.9,0,Weather
+United Airlines,1,EWR,IAD,12.7,33.9,0,On Time
+United Airlines,5,SFO,ORD,8.7,16.0,0,On Time
+United Airlines,2,EWR,IAH,9.6,18.0,0,On Time
+United Airlines,1,SFO,MCO,4.0,19.2,0,On Time
+United Airlines,12,EWR,ATL,12.0,19.7,0,On Time
+United Airlines,5,IAD,IAH,-7.2,-12.0,0,On Time
+United Airlines,10,ORD,IAH,10.2,-4.2,0,On Time
+United Airlines,4,ORD,SFO,9.1,2.9,0,On Time
+United Airlines,9,EWR,SFO,13.0,5.0,0,On Time
+United Airlines,10,ORD,LAS,-0.3,9.3,0,On Time
+United Airlines,8,LAX,LAS,7.1,18.1,0,On Time
+United Airlines,7,IAD,LAX,6.9,,1,Cancelled
+United Airlines,6,ORD,BOS,25.1,15.4,0,National Air System
+United Airlines,5,IAH,MCO,4.8,25.7,0,On Time
+United Airlines,12,SFO,MCO,13.6,12.4,0,On Time
+United Airlines,10,LAX,ORD,10.8,19.8,0,On Time
+United Airlines,12,DEN,MCO,6.9,10.4,0,On Time
+United Airlines,2,IAH,MCO,10.4,15.5,0,On Time
+United Airlines,9,IAH,BOS,29.2,37.9,0,Weather
+United Airlines,12,SFO,IAD,27.5,23.5,0,Late Aircraft
+United Airlines,3,EWR,LAS,11.3,27.4,0,On Time
+United Airlines,1,DEN,LAS,7.9,-4.9,0,On Time
+United Airlines,9,ORD,ATL,9.9,2.5,0,On Time
+United Airlines,8,SFO,MCO,29.7,45.6,0,Carrier
+United Airlines,11,EWR,BOS,27.5,36.4,0,National Air System
+United Airlines,3,DEN,LAS,22.8,51.2,0,Late Aircraft
+United Airlines,10,IAH,BOS,5.3,9.0,0,On Time
+United Airlines,3,DEN,DEN,-6.7,13.3,0,On Time
+United Airlines,3,EWR,IAD,32.5,16.9,0,Carrier
+United Airlines,3,DEN,MCO,-2.0,-13.1,0,On Time
+United Airlines,10,DEN,ATL,10.6,22.6,0,On Time
+United Airlines,8,DEN,ORD,1.4,-13.0,0,On Time
+United Airlines,7,DEN,LAS,11.4,12.4,0,On Time
+United Airlines,5,SFO,DEN,2.8,17.5,0,On Time
+United Airlines,11,LAX,BOS,26.8,34.8,0,Carrier
+United Airlines,6,ORD,SFO,16.4,19.5,0,Weather
+United Airlines,10,LAX,IAH,3.3,1.8,0,On Time
+United Airlines,6,IAH,MCO,15.5,20.5,0,Security
+United Airlines,6,EWR,MCO,5.4,14.2,0,On Time
+United Airlines,6,EWR,DEN,11.8,8.2,0,On Time
+United Airlines,5,ORD,BOS,1.7,8.4,0,On Time
+United Airlines,9,SFO,LAX,11.2,25.0,0,On Time
+United Airlines,7,SFO,MCO,6.9,7.7,0,On Time
+United Airlines,4,SFO,LAX,6.9,10.6,0,On Time
+United Airlines,11,IAH,SFO,6.6,14.4,0,On Time
+United Airlines,6,IAH,DEN,7.1,15.6,0,On Time
+United Airlines,7,EWR,BOS,12.5,24.3,0,On Time
+United Airlines,11,ORD,BOS,8.5,1.4,0,On Time
+United Airlines,8,IAH,IAD,1.8,-0.5,0,On Time
+United Airlines,2,EWR,IAH,19.9,18.0,0,Carrier
+United Airlines,12,EWR,LAS,10.9,4.9,0,On Time
+United Airlines,8,DEN,LAS,9.2,-5.8,0,On Time
+United Airlines,5,SFO,ORD,24.1,-5.4,0,Weather
+United Airlines,3,IAD,ATL,11.1,26.1,0,On Time
+United Airlines,10,IAD,DEN,-3.8,-16.3,0,On Time
+United Airlines,8,DEN,SFO,0.3,19.0,0,On Time
+United Airlines,7,IAH,BOS,16.0,26.4,0,Carrier
+United Airlines,11,DEN,IAH,5.5,4.4,0,On Time
+United Airlines,10,SFO,LAX,7.0,16.2,0,On Time
+United Airlines,3,EWR,DEN,15.7,23.0,0,Weather
+United Airlines,5,IAH,ORD,12.7,4.7,0,On Time
+United Airlines,4,LAX,DEN,0.1,3.0,0,On Time
+United Airlines,9,ORD,ORD,4.4,-2.4,0,On Time
+United Airlines,1,DEN,BOS,10.7,20.2,0,On Time
+United Airlines,7,DEN,ATL,15.4,11.2,0,Weather
+United Airlines,10,EWR,ORD,9.9,11.9,0,On Time
+United Airlines,11,ORD,BOS,26.0,27.6,0,Security
+United Airlines,5,ORD,BOS,9.3,13.5,0,On Time
+United Airlines,10,EWR,ATL,15.5,35.1,0,Weather
+United Airlines,2,EWR,LAS,14.6,15.2,0,On Time
+United Airlines,11,LAX,DEN,0.9,16.1,0,On Time
+United Airlines,2,ORD,MCO,4.8,12.6,0,On Time
+United Airlines,6,IAH,MCO,4.0,21.2,0,On Time
+United Airlines,10,ORD,LAX,16.3,15.9,0,National Air System
+United Airlines,3,IAD,LAX,-5.3,4.7,0,On Time
+United Airlines,4,ORD,MCO,4.1,6.5,0,On Time
+United Airlines,9,IAH,SFO,0.5,-26.4,0,On Time
+United Airlines,9,LAX,MCO,0.3,-7.6,0,On Time
+United Airlines,8,LAX,LAX,8.9,17.7,0,On Time
+United Airlines,9,EWR,IAH,28.4,36.6,0,Weather
+United Airlines,7,LAX,LAX,1.7,-8.2,0,On Time
+United Airlines,4,IAH,SFO,17.8,23.0,0,Carrier
+United Airlines,5,IAH,DEN,1.5,9.5,0,On Time
+United Airlines,3,EWR,MCO,16.8,,1,Cancelled
+United Airlines,11,EWR,ATL,12.9,23.2,0,On Time
+United Airlines,8,SFO,IAH,6.4,15.3,0,On Time
+United Airlines,6,IAH,BOS,27.3,29.9,0,Weather
+United Airlines,6,IAH,SFO,24.7,22.6,0,Weather
+United Airlines,12,SFO,LAX,6.7,20.1,0,On Time
+United Airlines,3,SFO,ATL,10.8,18.4,0,On Time
+United Airlines,8,EWR,ORD,12.0,1.2,0,On Time
+United Airlines,7,DEN,LAS,2.9,8.1,0,On Time
+United Airlines,8,EWR,MCO,11.0,2.5,0,On Time
+United Airlines,1,SFO,LAS,24.3,17.7,0,Security
+United Airlines,11,DEN,SFO,16.1,12.6,0,National Air System
+United Airlines,12,IAD,ORD,9.0,12.4,0,On Time
+United Airlines,7,EWR,ORD,31.4,38.1,0,Carrier
+United Airlines,9,EWR,ORD,20.5,19.4,0,Carrier
+United Airlines,12,ORD,BOS,8.0,7.3,0,On Time
+United Airlines,9,ORD,SFO,24.6,22.6,0,Carrier
+United Airlines,3,EWR,DEN,5.4,18.9,0,On Time
+United Airlines,8,IAD,LAS,9.3,-16.2,0,On Time
+United Airlines,8,EWR,DEN,6.8,6.7,0,On Time
+United Airlines,6,ORD,ATL,8.9,27.3,0,On Time
+United Airlines,9,SFO,IAD,4.1,12.3,0,On Time
+United Airlines,12,IAH,IAH,13.9,29.6,0,On Time
+United Airlines,12,SFO,IAH,6.4,-10.9,0,On Time
+United Airlines,6,EWR,DEN,11.2,1.8,0,On Time
+United Airlines,2,IAH,IAD,27.0,35.1,0,Security
+United Airlines,12,EWR,IAD,27.5,46.0,0,National Air System
+United Airlines,11,EWR,MCO,26.2,17.8,0,National Air System
+United Airlines,2,IAD,ATL,6.7,5.8,0,On Time
+United Airlines,12,EWR,SFO,19.2,26.2,0,Weather
+United Airlines,11,DEN,IAD,13.1,1.6,0,On Time
+United Airlines,7,IAH,LAX,30.7,38.9,0,Weather
+United Airlines,8,ORD,IAH,4.8,-19.0,0,On Time
+United Airlines,6,LAX,LAX,7.5,15.4,0,On Time
+United Airlines,1,EWR,ATL,14.3,7.3,0,On Time
+United Airlines,5,DEN,IAD,3.9,2.4,0,On Time
+United Airlines,10,IAD,LAS,-1.9,7.6,0,On Time
+United Airlines,1,DEN,IAH,12.1,19.6,0,On Time
+United Airlines,5,IAD,MCO,-0.3,2.6,0,On Time
+United Airlines,6,EWR,MCO,16.3,29.0,0,Weather
+United Airlines,7,IAH,ORD,15.6,1.6,0,Carrier
+United Airlines,12,ORD,BOS,10.0,15.0,0,On Time
+United Airlines,5,SFO,IAD,13.0,8.1,0,On Time
+United Airlines,5,IAD,ATL,13.4,25.6,0,On Time
+United Airlines,9,ORD,IAH,0.3,10.2,0,On Time
+United Airlines,6,DEN,BOS,7.7,17.9,0,On Time
+United Airlines,4,EWR,ATL,2.0,21.5,0,On Time
+United Airlines,6,DEN,DEN,11.1,25.4,0,On Time
+United Airlines,3,IAH,IAD,5.9,7.3,0,On Time
+United Airlines,3,IAD,SFO,0.6,3.6,0,On Time
+United Airlines,7,DEN,SFO,13.6,22.6,0,On Time
+United Airlines,6,ORD,IAD,9.5,13.9,0,On Time
+United Airlines,11,EWR,ORD,8.7,18.8,0,On Time
+United Airlines,5,EWR,ORD,11.4,-7.9,0,On Time
+United Airlines,8,EWR,SFO,13.1,34.9,0,On Time
+United Airlines,8,ORD,LAS,12.7,16.3,0,On Time
+United Airlines,1,LAX,IAH,10.8,-2.4,0,On Time
+United Airlines,8,DEN,SFO,13.5,7.4,0,On Time
+United Airlines,3,IAH,LAS,-0.4,-18.7,0,On Time
+United Airlines,12,EWR,BOS,27.8,19.9,0,Weather
+United Airlines,3,LAX,LAS,-7.8,-6.2,0,On Time
+United Airlines,6,SFO,BOS,18.6,36.7,0,Carrier
+United Airlines,2,EWR,ATL,14.3,21.4,0,On Time
+United Airlines,12,SFO,LAX,6.4,11.7,0,On Time
+United Airlines,7,DEN,ATL,12.1,3.7,0,On Time
+United Airlines,8,EWR,SFO,11.8,6.6,0,On Time
+United Airlines,1,IAH,BOS,11.8,7.3,0,On Time
+United Airlines,9,IAH,SFO,-7.7,-11.8,0,On Time
+United Airlines,3,EWR,IAD,6.2,5.7,0,On Time
+United Airlines,11,IAD,IAH,3.3,3.5,0,On Time
+United Airlines,3,LAX,MCO,11.1,10.7,0,On Time
+United Airlines,3,DEN,SFO,-6.2,-9.9,0,On Time
+United Airlines,1,IAH,IAH,7.6,12.0,0,On Time
+United Airlines,7,IAH,LAS,16.4,16.3,0,Carrier
+United Airlines,7,DEN,ATL,34.4,21.4,0,National Air System
+United Airlines,1,DEN,LAS,3.7,7.0,0,On Time
+United Airlines,10,EWR,MCO,11.1,12.9,0,On Time
+United Airlines,6,IAH,BOS,2.0,-10.8,0,On Time
+United Airlines,7,LAX,IAD,11.2,8.3,0,On Time
+United Airlines,6,IAH,IAH,23.9,32.9,0,Late Aircraft
+United Airlines,6,EWR,IAD,39.6,31.2,0,Weather
+United Airlines,7,SFO,LAX,17.0,7.6,0,Weather
+United Airlines,3,EWR,SFO,-0.4,-0.6,0,On Time
+United Airlines,3,ORD,BOS,20.4,29.6,0,Weather
+United Airlines,11,EWR,LAX,3.7,24.8,0,On Time
+United Airlines,12,ORD,DEN,6.0,15.6,0,On Time
+United Airlines,5,SFO,SFO,21.8,35.6,0,Late Aircraft
+United Airlines,4,IAH,LAS,2.6,9.1,0,On Time
+United Airlines,8,EWR,ATL,12.0,8.1,0,On Time
+United Airlines,6,LAX,IAH,18.0,27.5,0,National Air System
+United Airlines,1,LAX,MCO,8.6,10.7,0,On Time
+United Airlines,3,LAX,MCO,14.5,21.3,0,On Time
+United Airlines,9,EWR,LAS,10.0,3.5,0,On Time
+United Airlines,8,IAH,ORD,13.2,20.9,0,On Time
+United Airlines,1,IAD,MCO,18.0,19.8,0,Late Aircraft
+United Airlines,4,SFO,IAH,4.5,9.8,0,On Time
+United Airlines,4,EWR,LAS,2.4,4.5,0,On Time
+United Airlines,9,EWR,BOS,15.7,15.9,0,Late Aircraft
+United Airlines,1,IAH,MCO,5.0,12.8,0,On Time
+United Airlines,2,IAD,IAD,9.8,8.7,0,On Time
+United Airlines,10,DEN,LAS,-6.5,-19.4,0,On Time
+United Airlines,3,IAH,IAH,2.2,-13.5,0,On Time
+United Airlines,8,EWR,IAD,12.4,17.2,0,On Time
+United Airlines,4,DEN,SFO,-6.5,-8.0,0,On Time
+United Airlines,2,LAX,SFO,6.4,-7.9,0,On Time
+United Airlines,4,ORD,MCO,4.7,8.8,0,On Time
+United Airlines,9,SFO,IAD,8.5,10.6,0,On Time
+United Airlines,11,IAD,ATL,19.6,17.6,0,Carrier
+United Airlines,10,EWR,SFO,18.2,23.7,0,Carrier
+United Airlines,6,IAH,ATL,7.9,24.1,0,On Time
+United Airlines,8,ORD,BOS,14.8,30.6,0,On Time
+United Airlines,3,SFO,LAS,9.9,14.3,0,On Time
+United Airlines,5,DEN,LAX,0.0,2.2,0,On Time
+United Airlines,11,DEN,IAH,-1.1,3.5,0,On Time
+United Airlines,1,SFO,LAS,7.6,13.7,0,On Time
+United Airlines,2,IAH,IAH,20.3,20.6,0,Weather
+United Airlines,3,IAD,IAD,-5.2,,1,Cancelled
+United Airlines,1,DEN,BOS,0.9,-11.8,0,On Time
+United Airlines,3,EWR,DEN,2.9,6.7,0,On Time
+United Airlines,8,SFO,MCO,7.0,14.8,0,On Time
+United Airlines,6,SFO,IAH,20.0,18.1,0,Weather
+United Airlines,11,ORD,IAH,4.8,6.8,0,On Time
+United Airlines,10,LAX,IAD,10.3,2.2,0,On Time
+United Airlines,5,IAD,ATL,3.6,-5.9,0,On Time
+United Airlines,4,ORD,LAS,-3.9,1.2,0,On Time
+United Airlines,6,IAD,DEN,8.2,3.9,0,On Time
+United Airlines,8,EWR,ORD,26.6,11.8,0,Late Aircraft
+United Airlines,4,EWR,MCO,9.5,1.4,0,On Time
+United Airlines,8,EWR,LAX,13.7,7.0,0,On Time
+United Airlines,6,LAX,ORD,24.5,35.2,0,Weather
+United Airlines,7,DEN,LAS,4.5,9.3,0,On Time
+United Airlines,6,EWR,MCO,12.0,6.3,0,On Time
+United Airlines,5,IAH,IAH,12.3,9.4,0,On Time
+United Airlines,12,DEN,LAX,17.8,33.9,0,Carrier
+United Airlines,10,EWR,ATL,1.2,13.6,0,On Time
+United Airlines,3,LAX,DEN,7.5,-0.7,0,On Time
+United Airlines,11,LAX,ATL,2.7,17.3,0,On Time
+United Airlines,7,IAH,BOS,1.4,3.6,0,On Time
+United Airlines,11,IAD,IAD,4.8,15.8,0,On Time
+United Airlines,10,IAH,MCO,28.0,29.4,0,Weather
+United Airlines,6,IAD,ATL,21.9,36.8,0,Security
+United Airlines,1,DEN,ORD,6.8,-1.8,0,On Time
+United Airlines,4,DEN,IAD,-5.4,-5.0,0,On Time
+United Airlines,7,EWR,ATL,6.4,21.6,0,On Time
+United Airlines,8,LAX,SFO,11.6,-9.3,0,On Time
+United Airlines,4,IAH,BOS,6.9,9.4,0,On Time
+United Airlines,3,EWR,LAS,15.2,14.3,0,Carrier
+United Airlines,10,EWR,DEN,13.8,23.6,0,On Time
+United Airlines,12,DEN,BOS,17.8,31.5,0,Late Aircraft
+United Airlines,7,IAH,IAD,13.6,23.9,0,On Time
+United Airlines,3,SFO,SFO,18.1,23.5,0,Weather
+United Airlines,4,LAX,MCO,-0.6,2.8,0,On Time
+United Airlines,1,EWR,ORD,12.5,12.1,0,On Time
+United Airlines,11,SFO,DEN,0.1,5.2,0,On Time
+United Airlines,2,EWR,DEN,8.3,25.9,0,On Time
+United Airlines,8,LAX,BOS,21.5,16.2,0,Carrier
+United Airlines,4,LAX,IAD,9.4,8.4,0,On Time
+United Airlines,7,DEN,MCO,0.8,3.0,0,On Time
+United Airlines,8,SFO,IAH,39.7,52.7,0,Weather
+United Airlines,10,ORD,SFO,6.5,11.7,0,On Time
+United Airlines,3,IAH,IAH,4.7,17.5,0,On Time
+United Airlines,1,LAX,ORD,2.9,16.2,0,On Time
+United Airlines,3,IAH,MCO,0.2,9.1,0,On Time
+United Airlines,11,ORD,MCO,10.4,2.8,0,On Time
+United Airlines,11,IAH,SFO,12.7,32.3,0,On Time
+United Airlines,8,LAX,LAX,14.1,31.2,0,On Time
+United Airlines,8,ORD,IAH,9.4,13.0,0,On Time
+United Airlines,8,EWR,ATL,10.3,-0.5,0,On Time
+United Airlines,3,SFO,DEN,-1.0,-13.6,0,On Time
+United Airlines,11,LAX,LAX,18.6,24.1,0,Late Aircraft
+United Airlines,6,EWR,ATL,25.8,21.8,0,Weather
+United Airlines,6,EWR,IAD,20.7,6.5,0,National Air System
+United Airlines,7,EWR,SFO,27.5,14.7,0,Weather
+United Airlines,1,ORD,IAD,8.2,6.5,0,On Time
+United Airlines,3,IAH,DEN,11.7,16.6,0,On Time
+United Airlines,9,SFO,LAS,10.2,27.3,0,On Time
+United Airlines,2,DEN,ATL,16.0,23.8,0,Carrier
+United Airlines,8,DEN,LAX,4.6,3.8,0,On Time
+United Airlines,4,ORD,ATL,-5.3,1.5,0,On Time
+United Airlines,6,LAX,ATL,13.5,19.4,0,On Time
+United Airlines,4,IAH,SFO,0.6,11.0,0,On Time
+United Airlines,5,IAD,IAD,-6.9,-4.3,0,On Time
+United Airlines,9,DEN,IAH,17.0,30.4,0,Security
+United Airlines,5,EWR,LAS,17.9,29.1,0,Weather
+United Airlines,7,SFO,SFO,16.3,20.1,0,Weather
+United Airlines,7,ORD,ORD,7.6,9.4,0,On Time
+United Airlines,8,SFO,SFO,4.0,16.2,0,On Time
+United Airlines,12,EWR,DEN,6.1,2.0,0,On Time
+United Airlines,9,EWR,LAS,4.3,-7.8,0,On Time
+United Airlines,4,LAX,MCO,9.9,-2.2,0,On Time
+United Airlines,1,EWR,ORD,9.6,4.6,0,On Time
+United Airlines,4,LAX,BOS,7.8,17.4,0,On Time
+United Airlines,8,ORD,SFO,18.4,17.2,0,National Air System
+United Airlines,1,DEN,ATL,13.8,18.8,0,On Time
+United Airlines,7,SFO,IAH,3.6,1.6,0,On Time
+United Airlines,8,IAH,MCO,6.0,4.1,0,On Time
+United Airlines,5,ORD,SFO,9.6,2.3,0,On Time
+United Airlines,10,EWR,SFO,25.5,27.6,0,Carrier
+United Airlines,2,EWR,LAX,24.5,25.7,0,Late Aircraft
+United Airlines,2,ORD,LAX,11.8,18.9,0,On Time
+United Airlines,9,DEN,MCO,17.1,23.0,0,Carrier
+United Airlines,7,IAD,IAD,13.7,14.7,0,On Time
+United Airlines,9,LAX,LAX,-5.3,-17.4,0,On Time
+United Airlines,6,SFO,ATL,19.6,33.3,0,Weather
+United Airlines,4,SFO,ORD,18.0,20.1,0,Carrier
+United Airlines,10,DEN,BOS,26.2,30.0,0,National Air System
+United Airlines,10,ORD,LAS,1.1,20.1,0,On Time
+United Airlines,9,IAD,BOS,-3.9,8.2,0,On Time
+United Airlines,4,SFO,BOS,13.7,21.2,0,On Time
+United Airlines,8,DEN,LAS,15.0,18.0,0,On Time
+United Airlines,5,EWR,LAX,11.1,14.0,0,On Time
+United Airlines,2,IAH,MCO,21.4,26.8,0,Carrier
+United Airlines,12,IAH,LAS,19.7,26.8,0,Late Aircraft
+United Airlines,3,LAX,DEN,8.0,28.1,0,On Time
+United Airlines,12,DEN,IAD,7.8,35.5,0,On Time
+United Airlines,6,ORD,ORD,20.6,26.5,0,Security
+United Airlines,3,IAD,IAH,-4.0,-22.5,0,On Time
+United Airlines,7,EWR,LAX,18.7,12.2,0,Weather
+United Airlines,11,IAH,IAD,6.9,28.0,0,On Time
+United Airlines,9,EWR,LAS,-0.4,9.8,0,On Time
+United Airlines,10,SFO,DEN,9.0,16.3,0,On Time
+United Airlines,8,IAD,IAH,7.1,8.4,0,On Time
+United Airlines,9,ORD,ORD,8.8,-0.1,0,On Time
+United Airlines,11,LAX,ORD,1.0,20.8,0,On Time
+United Airlines,4,ORD,LAX,13.8,8.6,0,On Time
+United Airlines,7,IAD,LAS,31.3,41.6,0,Weather
+United Airlines,4,SFO,IAD,-2.0,-12.0,0,On Time
+United Airlines,12,LAX,MCO,5.0,5.8,0,On Time
+United Airlines,12,EWR,IAD,8.4,21.3,0,On Time
+United Airlines,1,IAD,IAD,5.5,6.0,0,On Time
+United Airlines,9,SFO,ORD,8.6,7.9,0,On Time
+United Airlines,12,ORD,MCO,19.9,23.0,0,Weather
+United Airlines,3,LAX,MCO,5.5,-4.9,0,On Time
+United Airlines,7,ORD,LAX,19.5,7.3,0,Weather
+United Airlines,12,LAX,IAH,10.6,20.7,0,On Time
+United Airlines,1,EWR,SFO,8.0,6.8,0,On Time
+United Airlines,9,SFO,BOS,-0.9,9.2,0,On Time
+United Airlines,5,DEN,BOS,1.8,16.0,0,On Time
+United Airlines,12,EWR,ORD,10.3,25.3,0,On Time
+United Airlines,12,EWR,SFO,19.3,6.1,0,Weather
+United Airlines,12,EWR,IAH,10.3,6.3,0,On Time
+United Airlines,7,IAH,SFO,7.7,,1,Cancelled
+United Airlines,11,ORD,LAX,20.5,29.0,0,Late Aircraft
+United Airlines,11,DEN,IAD,19.9,45.4,0,Security
+United Airlines,5,ORD,ORD,17.4,11.3,0,Security
+United Airlines,10,ORD,MCO,4.8,19.5,0,On Time
+United Airlines,1,SFO,ORD,5.3,12.0,0,On Time
+United Airlines,8,EWR,BOS,20.8,7.4,0,National Air System
+United Airlines,4,IAD,IAH,-2.6,-5.1,0,On Time
+United Airlines,2,LAX,SFO,14.5,20.1,0,On Time
+United Airlines,2,DEN,IAH,2.7,-11.3,0,On Time
+United Airlines,9,DEN,LAX,1.5,-16.2,0,On Time
+United Airlines,5,LAX,ORD,10.7,-3.9,0,On Time
+United Airlines,9,EWR,LAS,-1.1,4.5,0,On Time
+United Airlines,1,EWR,ORD,8.0,6.2,0,On Time
+United Airlines,5,EWR,MCO,11.5,8.3,0,On Time
+United Airlines,7,SFO,ORD,18.7,15.8,0,National Air System
+United Airlines,10,EWR,DEN,11.9,0.7,0,On Time
+United Airlines,5,DEN,LAX,1.4,-0.2,0,On Time
+United Airlines,8,IAD,ATL,20.0,4.8,0,Weather
+United Airlines,11,LAX,LAX,1.0,15.9,0,On Time
+United Airlines,8,IAH,SFO,4.8,24.7,0,On Time
+United Airlines,4,EWR,ATL,11.4,-8.9,0,On Time
+United Airlines,1,LAX,SFO,0.5,-1.2,0,On Time
+United Airlines,11,DEN,SFO,28.0,27.0,0,Late Aircraft
+United Airlines,1,EWR,MCO,8.1,,1,Cancelled
+United Airlines,11,EWR,MCO,20.7,33.7,0,National Air System
+United Airlines,7,IAD,IAD,3.8,2.1,0,On Time
+United Airlines,12,DEN,BOS,27.8,29.9,0,Weather
+United Airlines,10,LAX,IAD,3.3,36.1,0,On Time
+United Airlines,12,LAX,IAD,7.0,8.9,0,On Time
+United Airlines,5,DEN,BOS,0.9,21.6,0,On Time
+United Airlines,10,IAH,LAS,-1.9,6.1,0,On Time
+United Airlines,6,IAH,ATL,9.5,7.0,0,On Time
+United Airlines,7,ORD,IAH,6.1,1.9,0,On Time
+United Airlines,8,IAH,IAD,7.2,10.1,0,On Time
+United Airlines,11,SFO,ORD,17.5,9.2,0,Security
+United Airlines,12,DEN,ORD,13.0,7.4,0,On Time
+United Airlines,10,LAX,SFO,-3.1,-4.3,0,On Time
+United Airlines,6,IAH,BOS,9.7,15.6,0,On Time
+United Airlines,6,DEN,SFO,24.1,45.4,0,Weather
+United Airlines,9,DEN,DEN,-0.2,-2.0,0,On Time
+United Airlines,4,DEN,DEN,-3.5,4.1,0,On Time
+United Airlines,2,SFO,IAH,14.3,1.0,0,On Time
+United Airlines,5,EWR,MCO,-1.8,11.8,0,On Time
+United Airlines,4,IAH,MCO,1.1,-13.1,0,On Time
+United Airlines,5,EWR,BOS,22.5,33.5,0,Late Aircraft
+United Airlines,4,ORD,BOS,3.5,5.7,0,On Time
+United Airlines,1,IAH,IAD,16.8,18.6,0,Late Aircraft
+United Airlines,1,DEN,DEN,0.4,0.4,0,On Time
+United Airlines,12,IAD,IAD,9.2,-0.8,0,On Time
+United Airlines,6,DEN,MCO,8.6,-0.9,0,On Time
+United Airlines,6,SFO,ATL,17.7,29.1,0,Security
+United Airlines,9,IAH,ATL,3.8,6.9,0,On Time
+United Airlines,4,DEN,BOS,19.7,19.6,0,Carrier
+United Airlines,12,EWR,SFO,12.5,19.9,0,On Time
+United Airlines,10,ORD,MCO,5.7,9.7,0,On Time
+United Airlines,2,ORD,ATL,6.8,1.9,0,On Time
+United Airlines,6,IAH,MCO,11.1,38.7,0,On Time
+United Airlines,11,EWR,LAX,11.4,21.8,0,On Time
+United Airlines,12,EWR,ORD,10.4,14.7,0,On Time
+United Airlines,7,ORD,DEN,20.8,18.7,0,Late Aircraft
+United Airlines,8,IAD,IAD,6.6,19.1,0,On Time
+United Airlines,3,ORD,MCO,0.2,-4.7,0,On Time
+United Airlines,12,IAH,ORD,2.7,-3.0,0,On Time
+United Airlines,4,EWR,LAX,4.3,24.2,0,On Time
+United Airlines,12,DEN,IAD,6.5,9.8,0,On Time
+United Airlines,8,ORD,MCO,3.5,-1.1,0,On Time
+United Airlines,8,EWR,BOS,14.5,17.6,0,On Time
+United Airlines,7,IAH,ORD,26.9,38.4,0,Weather
+United Airlines,4,EWR,IAD,0.2,9.4,0,On Time
+United Airlines,3,EWR,MCO,7.9,20.6,0,On Time
+United Airlines,4,EWR,ORD,6.3,-3.2,0,On Time
+United Airlines,3,EWR,LAX,14.2,26.7,0,On Time
+United Airlines,10,EWR,MCO,15.0,16.2,0,On Time
+United Airlines,5,ORD,MCO,33.8,37.7,0,Carrier
+United Airlines,1,LAX,MCO,9.3,24.4,0,On Time
+United Airlines,12,DEN,IAH,5.8,15.8,0,On Time
+United Airlines,11,IAH,BOS,3.2,9.7,0,On Time
+United Airlines,12,ORD,LAX,9.8,-7.0,0,On Time
+United Airlines,12,IAD,IAD,6.7,9.2,0,On Time
+United Airlines,3,IAH,IAH,23.1,18.3,0,National Air System
+United Airlines,6,EWR,SFO,22.4,32.5,0,Weather
+United Airlines,10,DEN,IAH,7.6,20.5,0,On Time
+United Airlines,9,EWR,DEN,1.6,1.6,0,On Time
+United Airlines,3,ORD,DEN,11.9,8.2,0,On Time
+United Airlines,10,IAH,MCO,14.9,33.5,0,On Time
+United Airlines,4,LAX,IAH,1.4,-1.6,0,On Time
+United Airlines,4,IAH,SFO,-0.9,-9.8,0,On Time
+United Airlines,7,SFO,IAH,30.1,24.8,0,Late Aircraft
+United Airlines,8,IAD,BOS,6.4,3.9,0,On Time
+United Airlines,8,EWR,BOS,10.9,5.3,0,On Time
+United Airlines,2,ORD,SFO,3.1,14.6,0,On Time
+United Airlines,11,IAH,IAH,6.5,-12.5,0,On Time
+United Airlines,4,IAH,ORD,5.3,-0.5,0,On Time
+United Airlines,2,IAH,BOS,16.9,19.4,0,Weather
+United Airlines,11,IAD,BOS,12.1,17.2,0,On Time
+United Airlines,12,SFO,ATL,17.9,37.8,0,Weather
+United Airlines,11,DEN,IAH,21.2,39.7,0,Late Aircraft
+United Airlines,10,ORD,BOS,-1.1,-14.1,0,On Time
+United Airlines,8,LAX,LAX,3.0,-13.1,0,On Time
+United Airlines,7,IAD,IAH,16.6,19.8,0,Weather
+United Airlines,2,LAX,DEN,6.2,2.5,0,On Time
+United Airlines,6,EWR,ATL,26.0,17.1,0,Carrier
+United Airlines,5,DEN,BOS,2.9,6.1,0,On Time
+United Airlines,4,EWR,ATL,3.9,9.2,0,On Time
+United Airlines,9,ORD,DEN,10.8,5.4,0,On Time
+United Airlines,7,EWR,SFO,16.9,13.7,0,Security
+United Airlines,2,DEN,SFO,6.9,2.3,0,On Time
+United Airlines,4,SFO,IAH,38.4,37.3,0,Weather
+United Airlines,9,EWR,DEN,21.0,29.4,0,Late Aircraft
+United Airlines,2,ORD,LAS,16.2,8.4,0,Weather
+United Airlines,11,IAH,LAS,8.1,4.7,0,On Time
+United Airlines,7,ORD,IAH,13.4,12.4,0,On Time
+United Airlines,7,EWR,MCO,13.9,16.8,0,On Time
+United Airlines,8,IAH,ATL,13.0,18.8,0,On Time
+United Airlines,10,SFO,ATL,1.7,25.1,0,On Time
+United Airlines,5,EWR,SFO,1.0,9.7,0,On Time
+United Airlines,9,EWR,LAS,7.8,16.8,0,On Time
+United Airlines,7,ORD,IAD,15.8,16.1,0,Weather
+United Airlines,4,IAD,BOS,13.0,6.2,0,On Time
+United Airlines,11,DEN,BOS,1.9,-0.4,0,On Time
+United Airlines,10,SFO,BOS,5.5,1.4,0,On Time
+United Airlines,8,ORD,SFO,18.0,24.9,0,Weather
+United Airlines,11,DEN,DEN,11.8,-1.7,0,On Time
+United Airlines,11,EWR,ORD,31.2,40.1,0,Weather
+United Airlines,9,DEN,LAS,1.0,2.8,0,On Time
+United Airlines,11,IAD,LAS,1.5,11.8,0,On Time
+United Airlines,9,DEN,IAD,4.0,-0.2,0,On Time
+United Airlines,9,LAX,ATL,1.4,-4.6,0,On Time
+United Airlines,8,SFO,MCO,10.2,9.1,0,On Time
+United Airlines,9,EWR,IAH,4.4,3.1,0,On Time
+United Airlines,3,IAD,ATL,5.8,16.9,0,On Time
+United Airlines,11,EWR,DEN,7.6,18.6,0,On Time
+United Airlines,11,DEN,IAH,14.2,36.3,0,On Time
+United Airlines,1,EWR,LAS,18.7,16.7,0,Weather
+United Airlines,10,EWR,DEN,11.7,-18.8,0,On Time
+United Airlines,2,IAH,IAH,0.9,-0.2,0,On Time
+United Airlines,5,ORD,IAD,7.4,12.7,0,On Time
+United Airlines,9,IAH,IAD,13.9,24.0,0,On Time
+United Airlines,3,DEN,LAX,11.1,17.1,0,On Time
+United Airlines,10,EWR,ORD,14.4,12.4,0,On Time
+United Airlines,10,EWR,IAD,8.4,28.5,0,On Time
+United Airlines,7,DEN,LAS,11.0,3.7,0,On Time
+United Airlines,1,ORD,MCO,22.2,,1,Cancelled
+United Airlines,4,SFO,BOS,7.6,-0.2,0,On Time
+United Airlines,8,DEN,LAX,13.8,17.0,0,On Time
+United Airlines,12,LAX,BOS,52.4,71.3,0,Weather
+United Airlines,8,SFO,ORD,10.9,12.5,0,On Time
+United Airlines,4,IAH,IAH,-6.7,-5.0,0,On Time
+United Airlines,8,SFO,SFO,11.9,-2.1,0,On Time
+United Airlines,7,ORD,IAD,12.3,12.4,0,On Time
+United Airlines,10,ORD,MCO,7.5,22.0,0,On Time
+United Airlines,2,SFO,ORD,13.7,14.2,0,On Time
+United Airlines,10,IAH,BOS,-6.4,-6.6,0,On Time
+United Airlines,7,SFO,LAX,17.9,32.0,0,Weather
+United Airlines,12,LAX,IAD,10.7,10.6,0,On Time
+United Airlines,5,LAX,LAS,1.2,17.1,0,On Time
+United Airlines,8,IAD,IAD,2.6,-7.2,0,On Time
+United Airlines,12,IAH,LAX,27.4,,1,Cancelled
+United Airlines,2,ORD,LAX,6.1,25.6,0,On Time
+United Airlines,12,DEN,SFO,17.5,30.6,0,Carrier
+United Airlines,9,ORD,IAD,-0.2,-15.9,0,On Time
+United Airlines,1,DEN,IAD,9.9,6.5,0,On Time
+United Airlines,5,SFO,SFO,3.3,,1,Cancelled
+United Airlines,9,SFO,DEN,11.2,24.3,0,On Time
+United Airlines,1,ORD,DEN,7.1,-3.2,0,On Time
+United Airlines,8,EWR,IAH,10.6,3.4,0,On Time
+United Airlines,5,IAH,DEN,3.1,-10.0,0,On Time
+United Airlines,8,EWR,ATL,15.7,10.4,0,Weather
+United Airlines,1,LAX,IAD,9.3,-0.2,0,On Time
+United Airlines,11,ORD,MCO,18.6,37.6,0,Carrier
+United Airlines,12,EWR,IAD,9.6,6.1,0,On Time
+United Airlines,12,EWR,ATL,24.9,34.8,0,Carrier
+United Airlines,9,DEN,ATL,-4.0,-0.8,0,On Time
+United Airlines,2,DEN,BOS,12.7,15.7,0,On Time
